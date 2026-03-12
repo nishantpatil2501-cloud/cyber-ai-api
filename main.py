@@ -6,6 +6,9 @@ from flask_cors import CORS
 
 # 1. Initialize the Flask app
 app = Flask(__name__)
+@app.route('/')
+def home():
+    return "CogniFlow Cybersecurity API is active and running! Send POST requests to /predict to analyze network traffic."
 CORS(app)
 
 # 2. Load the "Saved" AI files (Make sure these names match your .pkl files!)
